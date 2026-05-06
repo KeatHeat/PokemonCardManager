@@ -3,16 +3,31 @@
   "WorkspaceRootPath": "C:\\Users\\khage\\OneDrive\\Documents\\GitHub\\PokemonCardManager\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|C:\\Users\\khage\\OneDrive\\Documents\\GitHub\\PokemonCardManager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|c:\\users\\khage\\onedrive\\documents\\github\\pokemoncardmanager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|c:\\users\\khage\\onedrive\\documents\\github\\pokemoncardmanager\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|C:\\Users\\khage\\OneDrive\\Documents\\GitHub\\PokemonCardManager\\carddataloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|solutionrelative:carddataloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|c:\\users\\khage\\onedrive\\documents\\github\\pokemoncardmanager\\carddataloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|solutionrelative:carddataloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|c:\\users\\khage\\onedrive\\documents\\github\\pokemoncardmanager\\pokemoncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|solutionrelative:pokemoncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|c:\\users\\khage\\onedrive\\documents\\github\\pokemoncardmanager\\carddata\\base1.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|solutionrelative:carddata\\base1.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|c:\\users\\khage\\onedrive\\documents\\github\\pokemoncardmanager\\carddata\\base5.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8063B1C2-12FC-437B-840F-47217DC995F2}|CardDatabase.csproj|solutionrelative:carddata\\base5.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\khage\\Downloads\\pokemon-tcg-data-master\\pokemon-tcg-data-master\\sets\\en.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +37,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -42,13 +57,65 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
+              "Title": "PokemonCard.cs",
+              "DocumentMoniker": "C:\\Users\\khage\\OneDrive\\Documents\\GitHub\\PokemonCardManager\\PokemonCard.cs",
+              "RelativeDocumentMoniker": "PokemonCard.cs",
+              "ToolTip": "C:\\Users\\khage\\OneDrive\\Documents\\GitHub\\PokemonCardManager\\PokemonCard.cs",
+              "RelativeToolTip": "PokemonCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T02:38:59.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "en.json",
+              "DocumentMoniker": "C:\\Users\\khage\\Downloads\\pokemon-tcg-data-master\\pokemon-tcg-data-master\\sets\\en.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\pokemon-tcg-data-master\\pokemon-tcg-data-master\\sets\\en.json",
+              "ToolTip": "C:\\Users\\khage\\Downloads\\pokemon-tcg-data-master\\pokemon-tcg-data-master\\sets\\en.json",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\pokemon-tcg-data-master\\pokemon-tcg-data-master\\sets\\en.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-06T01:58:44.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "base5.json",
+              "DocumentMoniker": "C:\\Users\\khage\\OneDrive\\Documents\\GitHub\\PokemonCardManager\\CardData\\base5.json",
+              "RelativeDocumentMoniker": "CardData\\base5.json",
+              "ToolTip": "C:\\Users\\khage\\OneDrive\\Documents\\GitHub\\PokemonCardManager\\CardData\\base5.json",
+              "RelativeToolTip": "CardData\\base5.json",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-06T01:58:15.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "base1.json",
+              "DocumentMoniker": "C:\\Users\\khage\\OneDrive\\Documents\\GitHub\\PokemonCardManager\\CardData\\base1.json",
+              "RelativeDocumentMoniker": "CardData\\base1.json",
+              "ToolTip": "C:\\Users\\khage\\OneDrive\\Documents\\GitHub\\PokemonCardManager\\CardData\\base1.json",
+              "RelativeToolTip": "CardData\\base1.json",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAAMAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-06T01:56:24.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\khage\\OneDrive\\Documents\\GitHub\\PokemonCardManager\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
               "ToolTip": "C:\\Users\\khage\\OneDrive\\Documents\\GitHub\\PokemonCardManager\\Form1.cs",
               "RelativeToolTip": "Form1.cs",
-              "ViewState": "AgIAALkAAAAAAAAAAAAswNkAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAywNQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-06T01:12:12.635Z",
               "EditorCaption": ""
@@ -68,7 +135,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\khage\\OneDrive\\Documents\\GitHub\\PokemonCardManager\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
