@@ -1,0 +1,17 @@
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\obj\Debug\CardDatabase.csproj.AssemblyReference.cache
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\obj\Debug\CardDatabase.Form1.resources
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\obj\Debug\CardDatabase.Properties.Resources.resources
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\obj\Debug\CardDatabase.csproj.GenerateResource.cache
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\obj\Debug\CardDatabase.csproj.CoreCompileInputs.cache
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\bin\Debug\CardDatabase.exe.config
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\bin\Debug\CardDatabase.exe
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\bin\Debug\CardDatabase.pdb
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\obj\Debug\CardDatabase.exe
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\obj\Debug\CardDatabase.pdb
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\bin\Debug\tessdata\eng.traineddata
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\bin\Debug\x86\leptonica-1.82.0.dll
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\bin\Debug\x86\tesseract50.dll
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\bin\Debug\x64\leptonica-1.82.0.dll
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\bin\Debug\x64\tesseract50.dll
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\bin\Debug\Tesseract.dll
+C:\Users\khage\OneDrive\Documents\OOD\CardDatabase\obj\Debug\CardData.1BCA929B.Up2Date
