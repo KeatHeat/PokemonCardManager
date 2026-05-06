@@ -8,6 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using Tesseract;
+using PokemonCardManager;
 
 namespace CardDatabase
 {
@@ -15,6 +16,7 @@ namespace CardDatabase
     {
         CardManager manager = new CardManager();
         string currentImagePath = "";
+        CardDataLoader dataLoader = new CardDataLoader();
 
         public Form1()
         {
